@@ -25,6 +25,12 @@ body {
     margin-right: 10px;
 }
 
+.lead {
+    font-size: 1.4rem;
+    font-weight: 600;   /* mais grossa que o padrão (300) */
+    color: #542616;
+}
+
 .sabores-lista {
     list-style: disc inside;
     margin: 0 0 6px 0;
