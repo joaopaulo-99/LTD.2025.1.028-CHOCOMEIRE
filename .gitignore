@@ -24,6 +24,8 @@ instance/
 .DS_Store
 Thumbs.db
 
+*.code-workspace
+
 # Editor
 .vscode/
 .idea/
